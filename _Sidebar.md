@@ -1,0 +1,1 @@
+* The concept of this page is to bring people together so as they can share idears, though and views about **Microsoft Azure** 
